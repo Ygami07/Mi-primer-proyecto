@@ -1,0 +1,50 @@
+GUIA RAPIDA - MI PRIMER PROYECTO
+
+1) APP WEB (INTERFAZ BONITA)
+- Archivo principal: app.py
+- Ejecutar:
+  & ".venv\Scripts\python.exe" ".\app.py"
+- Abrir en navegador:
+  http://127.0.0.1:5000
+
+2) QUE HACE LA APP WEB
+- Revisa una URL.
+- Cuenta cuantas veces aparece una palabra clave.
+- Guarda resultados en historial.csv.
+- Muestra ultimas busquedas.
+- Permite descargar historial.csv.
+- Permite analizar lote de URLs (pegadas o desde urls.txt).
+
+3) MODO LOTE (MUCHAS URLS)
+- Opcion A: Pegar URLs en la caja grande (una por linea) y pulsar "Revisar lote pegado".
+- Opcion B: Usar archivo urls.txt y pulsar "Revisar urls.txt".
+- Si urls.txt no existe, la app lo crea vacio.
+
+4) AUTOMATIZACION DIARIA (SIN TOCAR NADA)
+- Archivo: programar_tarea_diaria.bat
+- Accion: doble clic en programar_tarea_diaria.bat
+- Esto crea una tarea diaria de Windows a las 09:00.
+- Script ejecutado automaticamente: ejecutor_diario.py
+
+5) PREPARAR urls.txt
+- Crear/abrir urls.txt en la carpeta del proyecto.
+- Poner una URL por linea, ejemplo:
+  https://www.google.com
+  https://www.wikipedia.org
+- Guardar.
+
+6) PROBAR EJECUTOR MANUALMENTE
+- Ejecutar:
+  & ".venv\Scripts\python.exe" ".\ejecutor_diario.py"
+- Si urls.txt esta vacio, te avisa para agregar URLs.
+
+7) ARCHIVOS IMPORTANTES
+- app.py
+- templates/index.html
+- rastreador.py
+- ejecutor_diario.py
+- programar_tarea_diaria.bat
+- urls.txt
+- historial.csv
+
+FIN
